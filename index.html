@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8"/>
+<style>body{background-color:white;}</style>
+<script src="lib/htmlwidgets-1.6.4/htmlwidgets.js"></script>
+<script src="lib/d3-4.9.1/d3.min.js"></script>
+<script src="lib/sankey-1/sankey.js"></script>
+<script src="lib/sankeyNetwork-binding-0.4.1/sankeyNetwork.js"></script>
+  <meta charset="utf-8"/>
+  <title>Toulouse 2026 — Reports de voix</title>
+  <style>
+        body {
+          margin: 0;
+          font-family: Arial, sans-serif;
+          background: #ffffff;
+          color: #222;
+        }
+        .page {
+          max-width: 1400px;
+          margin: 0 auto;
+          padding: 28px 24px 40px 24px;
+        }
+        h1 {
+          margin: 0 0 10px 0;
+          font-size: 30px;
+          line-height: 1.2;
+        }
+        .meta {
+          font-size: 15px;
+          line-height: 1.6;
+          color: #444;
+          margin-bottom: 22px;
+        }
+        .graph-wrap {
+          margin-top: 5px;
+        }
+      </style>
+</head>
+<body>
+<div class="page">
+  <h1>Toulouse 2026 — Reports de voix entre les deux tours</h1>
+  <div class="meta">
+          Estimation par inférence écologique pour tableaux <em>R × C</em>,
+          à partir du modèle bayésien implémenté dans <code>ei.MD.bayes()</code>.<br><br>
+          <strong>Référence méthodologique :</strong>
+          Rosen, Ori & Jiang, Wenxin & King, Gary & Tanner, Martin. (2001).
+          <em>Bayesian and Frequentist Inference for Ecological Inference: The R × C Case</em>.
+          <em>Statistica Neerlandica</em>, 55, 134–156.<br>
+          <strong>Package R :</strong> <em>eiPack</em>.
+        </div>
+  <div class="graph-wrap">
+    <div id="htmlwidget-e62156d077132f9831e5" style="width:1400px;height:700px;" class="sankeyNetwork html-widget"></div>
+    <script type="application/json" data-for="htmlwidget-e62156d077132f9831e5">{"x":{"links":{"source":[0,1,2,3,4,5,0,1,2,3,4,5,0,1,2,3,4,5],"target":[6,6,6,6,6,6,7,7,7,7,7,7,8,8,8,8,8,8],"value":[0.4271738300021113,0.9722625351938999,0.02224226188645069,0.8891325372220352,0.3337746169615752,0.04888460670655832,0.5575739439117112,0.01523514131602686,0.9603416507028775,0.06277671420381942,0.5630579473090885,0.08572262524623699,0.01525222608617758,0.01250232349007324,0.01741608741067172,0.04809074857414538,0.1031674357293362,0.8653927680472047],"group":["Briancon","Moudenc","Piquemal","RN_Reconquete","Autres","NV","Briancon","Moudenc","Piquemal","RN_Reconquete","Autres","NV","Briancon","Moudenc","Piquemal","RN_Reconquete","Autres","NV"],"link_tooltip":["Briancon → Moudenc\n42.7% [37.6 ; 47.2]","Moudenc → Moudenc\n97.2% [96.2 ; 98.0]","Piquemal → Moudenc\n2.2% [1.4 ; 3.3]","RN_Reconquete → Moudenc\n88.9% [82.5 ; 93.5]","Autres → Moudenc\n33.4% [10.5 ; 61.4]","NV → Moudenc\n4.9% [3.5 ; 6.4]","Briancon → Piquemal\n55.8% [51.3 ; 60.9]","Moudenc → Piquemal\n1.5% [1.0 ; 2.2]","Piquemal → Piquemal\n96.0% [94.7 ; 97.1]","RN_Reconquete → Piquemal\n6.3% [3.1 ; 11.5]","Autres → Piquemal\n56.3% [27.9 ; 81.6]","NV → Piquemal\n8.6% [6.9 ; 10.1]","Briancon → NV\n1.5% [0.9 ; 2.6]","Moudenc → NV\n1.3% [0.8 ; 1.8]","Piquemal → NV\n1.7% [1.1 ; 2.7]","RN_Reconquete → NV\n4.8% [2.6 ; 8.5]","Autres → NV\n10.3% [4.3 ; 20.8]","NV → NV\n86.5% [85.6 ; 87.3]"]},"nodes":{"name":["Briancon (T1)","Moudenc (T1)","Piquemal (T1)","RN_Reconquete (T1)","Autres (T1)","NV (T1)","Moudenc (T2)","Piquemal (T2)","NV (T2)"],"group":["T1","T1","T1","T1","T1","T1","T2","T2","T2"],"node_tooltip":["Briancon (T1)","Moudenc (T1)","Piquemal (T1)","RN_Reconquete (T1)","Autres (T1)","NV (T1)","Moudenc (T2)","Piquemal (T2)","NV (T2)"]},"options":{"NodeID":"ID","NodeGroup":"group","LinkGroup":"group","colourScale":"d3.scaleOrdinal()\n      .domain([\"T1\",\"T2\",\"Briancon\",\"Moudenc\",\"Piquemal\",\"RN_Reconquete\",\"Autres\",\"NV\"])\n      .range([\"#d9d9d9\",\"#d9d9d9\",\"#59A14F\",\"#F28E2B\",\"#B07AA1\",\"#E15759\",\"#76B7B2\",\"#9C9C9C\"])","fontSize":18,"fontFamily":null,"nodeWidth":36,"nodePadding":30,"units":"","margin":{"top":null,"right":null,"bottom":null,"left":null},"iterations":32,"sinksRight":true}},"evals":[],"jsHooks":{"render":[{"code":"\n  function(el, x) {\n\n    // tooltip des noeuds\n    d3.select(el).selectAll(\".node\")\n      .select(\"title\")\n      .text(function(d) { return d.node_tooltip; });\n\n    // tooltip des liens\n    d3.select(el).selectAll(\".link\")\n      .select(\"title\")\n      .text(function(d) { return d.link_tooltip; });\n  }\n  ","data":null}]}}</script>
+  </div>
+</div>
+</body>
+</html>
