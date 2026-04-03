@@ -7,52 +7,73 @@
 <script src="lib/d3-4.9.1/d3.min.js"></script>
 <script src="lib/sankey-1/sankey.js"></script>
 <script src="lib/sankeyNetwork-binding-0.4.1/sankeyNetwork.js"></script>
-  <meta charset="utf-8"/>
+<link href="lib/htmltools-fill-0.5.9/fill.css" rel="stylesheet" />
+<link href="lib/datatables-css-0.0.0/datatables-crosstalk.css" rel="stylesheet" />
+<script src="lib/datatables-binding-0.34.0/datatables.js"></script>
+<script src="lib/jquery-3.6.0/jquery-3.6.0.min.js"></script>
+<link href="lib/dt-core-1.13.6/css/jquery.dataTables.min.css" rel="stylesheet" />
+<link href="lib/dt-core-1.13.6/css/jquery.dataTables.extra.css" rel="stylesheet" />
+<script src="lib/dt-core-1.13.6/js/jquery.dataTables.min.js"></script>
+<link href="lib/crosstalk-1.2.2/css/crosstalk.min.css" rel="stylesheet" />
+<script src="lib/crosstalk-1.2.2/js/crosstalk.min.js"></script>
   <title>Toulouse 2026 — Reports de voix</title>
   <style>
-        body {
-          margin: 0;
-          font-family: Arial, sans-serif;
-          background: #ffffff;
-          color: #222;
-        }
-        .page {
-          max-width: 1400px;
-          margin: 0 auto;
-          padding: 28px 24px 40px 24px;
-        }
-        h1 {
-          margin: 0 0 10px 0;
-          font-size: 30px;
-          line-height: 1.2;
-        }
-        .meta {
-          font-size: 15px;
-          line-height: 1.6;
-          color: #444;
-          margin-bottom: 22px;
-        }
-        .graph-wrap {
-          margin-top: 5px;
-        }
-      </style>
+          body {
+            margin: 0;
+            font-family: Arial, sans-serif;
+            background: #ffffff;
+            color: #222;
+          }
+          .page {
+            max-width: 1400px;
+            margin: 0 auto;
+            padding: 28px 24px 40px 24px;
+          }
+          h1 {
+            margin: 0 0 10px 0;
+            font-size: 30px;
+            line-height: 1.2;
+          }
+          .meta {
+            font-size: 15px;
+            line-height: 1.6;
+            color: #444;
+            margin-bottom: 22px;
+          }
+          .graph-wrap {
+            margin-top: 5px;
+          }
+          h2 {
+            margin-top: 35px;
+            margin-bottom: 10px;
+          }
+        </style>
 </head>
-<body>
-<div class="page">
-  <h1>Toulouse 2026 — Reports de voix entre les deux tours</h1>
-  <div class="meta">
-          Estimation par inférence écologique pour tableaux <em>R × C</em>,
-          à partir du modèle bayésien implémenté dans <code>ei.MD.bayes()</code>.<br><br>
-          <strong>Référence méthodologique :</strong>
-          Rosen, Ori & Jiang, Wenxin & King, Gary & Tanner, Martin. (2001).
-          <em>Bayesian and Frequentist Inference for Ecological Inference: The R × C Case</em>.
-          <em>Statistica Neerlandica</em>, 55, 134–156.<br>
-          <strong>Package R :</strong> <em>eiPack</em>.
-        </div>
-  <div class="graph-wrap">
-    <div id="htmlwidget-e62156d077132f9831e5" style="width:1400px;height:700px;" class="sankeyNetwork html-widget"></div>
-    <script type="application/json" data-for="htmlwidget-e62156d077132f9831e5">{"x":{"links":{"source":[0,1,2,3,4,5,0,1,2,3,4,5,0,1,2,3,4,5],"target":[6,6,6,6,6,6,7,7,7,7,7,7,8,8,8,8,8,8],"value":[0.4271738300021113,0.9722625351938999,0.02224226188645069,0.8891325372220352,0.3337746169615752,0.04888460670655832,0.5575739439117112,0.01523514131602686,0.9603416507028775,0.06277671420381942,0.5630579473090885,0.08572262524623699,0.01525222608617758,0.01250232349007324,0.01741608741067172,0.04809074857414538,0.1031674357293362,0.8653927680472047],"group":["Briancon","Moudenc","Piquemal","RN_Reconquete","Autres","NV","Briancon","Moudenc","Piquemal","RN_Reconquete","Autres","NV","Briancon","Moudenc","Piquemal","RN_Reconquete","Autres","NV"],"link_tooltip":["Briancon → Moudenc\n42.7% [37.6 ; 47.2]","Moudenc → Moudenc\n97.2% [96.2 ; 98.0]","Piquemal → Moudenc\n2.2% [1.4 ; 3.3]","RN_Reconquete → Moudenc\n88.9% [82.5 ; 93.5]","Autres → Moudenc\n33.4% [10.5 ; 61.4]","NV → Moudenc\n4.9% [3.5 ; 6.4]","Briancon → Piquemal\n55.8% [51.3 ; 60.9]","Moudenc → Piquemal\n1.5% [1.0 ; 2.2]","Piquemal → Piquemal\n96.0% [94.7 ; 97.1]","RN_Reconquete → Piquemal\n6.3% [3.1 ; 11.5]","Autres → Piquemal\n56.3% [27.9 ; 81.6]","NV → Piquemal\n8.6% [6.9 ; 10.1]","Briancon → NV\n1.5% [0.9 ; 2.6]","Moudenc → NV\n1.3% [0.8 ; 1.8]","Piquemal → NV\n1.7% [1.1 ; 2.7]","RN_Reconquete → NV\n4.8% [2.6 ; 8.5]","Autres → NV\n10.3% [4.3 ; 20.8]","NV → NV\n86.5% [85.6 ; 87.3]"]},"nodes":{"name":["Briancon (T1)","Moudenc (T1)","Piquemal (T1)","RN_Reconquete (T1)","Autres (T1)","NV (T1)","Moudenc (T2)","Piquemal (T2)","NV (T2)"],"group":["T1","T1","T1","T1","T1","T1","T2","T2","T2"],"node_tooltip":["Briancon (T1)","Moudenc (T1)","Piquemal (T1)","RN_Reconquete (T1)","Autres (T1)","NV (T1)","Moudenc (T2)","Piquemal (T2)","NV (T2)"]},"options":{"NodeID":"ID","NodeGroup":"group","LinkGroup":"group","colourScale":"d3.scaleOrdinal()\n      .domain([\"T1\",\"T2\",\"Briancon\",\"Moudenc\",\"Piquemal\",\"RN_Reconquete\",\"Autres\",\"NV\"])\n      .range([\"#d9d9d9\",\"#d9d9d9\",\"#59A14F\",\"#F28E2B\",\"#B07AA1\",\"#E15759\",\"#76B7B2\",\"#9C9C9C\"])","fontSize":18,"fontFamily":null,"nodeWidth":36,"nodePadding":30,"units":"","margin":{"top":null,"right":null,"bottom":null,"left":null},"iterations":32,"sinksRight":true}},"evals":[],"jsHooks":{"render":[{"code":"\n  function(el, x) {\n\n    // tooltip des noeuds\n    d3.select(el).selectAll(\".node\")\n      .select(\"title\")\n      .text(function(d) { return d.node_tooltip; });\n\n    // tooltip des liens\n    d3.select(el).selectAll(\".link\")\n      .select(\"title\")\n      .text(function(d) { return d.link_tooltip; });\n  }\n  ","data":null}]}}</script>
-  </div>
-</div>
-</body>
+<html>
+  <body>
+    <div class="page">
+      <h1>Toulouse 2026 — Reports de voix entre les deux tours</h1>
+      <div class="meta">
+              Estimation par inférence écologique pour tableaux <em>R × C</em>,
+              à partir du modèle bayésien implémenté dans <code>ei.MD.bayes()</code>.<br><br>
+              <strong>Référence méthodologique :</strong>
+              Rosen, Ori & Jiang, Wenxin & King, Gary & Tanner, Martin. (2001).
+              <em>Bayesian and Frequentist Inference for Ecological Inference: The R × C Case</em>.
+              <em>Statistica Neerlandica</em>, 55, 134–156.<br>
+              <strong>Package R :</strong> <em>eiPack</em>.
+              <strong>Update :</strong> <em>04/04/2026</em>.
+              </div>
+      <div class="graph-wrap">
+        <h2>Diagramme de Sankey</h2>
+        <div id="htmlwidget-3666cfc3813ce4f58628" style="width:1400px;height:700px;" class="sankeyNetwork html-widget"></div>
+        <script type="application/json" data-for="htmlwidget-3666cfc3813ce4f58628">{"x":{"links":{"source":[0,0,0,1,1,1,2,2,2,3,3,3,4,4,4,5,5,5],"target":[6,7,8,6,7,8,6,7,8,6,7,8,6,7,8,6,7,8],"value":[0.3397657843218928,0.09575062516447126,0.5644835905136359,0.3861167353002861,0.02017640529678292,0.593706859402931,0.9756364012688443,0.01204938397559742,0.01231421475555821,0.06931411164645505,0.8100877841579112,0.1205981041956338,0.01298065440651971,0.01631345508517752,0.9707058905083028,0.8117492662742831,0.07860053034520893,0.1096502033805079],"group":["Autres","Autres","Autres","Briancon","Briancon","Briancon","Moudenc","Moudenc","Moudenc","NV","NV","NV","Piquemal","Piquemal","Piquemal","RN_Reconquete","RN_Reconquete","RN_Reconquete"],"link_tooltip":["Autres → Moudenc\n34.0% [13.0 ; 62.8]","Autres → NV\n9.6% [6.3 ; 14.0]","Autres → Piquemal\n56.4% [25.6 ; 78.6]","Briancon → Moudenc\n38.6% [33.4 ; 44.3]","Briancon → NV\n2.0% [1.4 ; 2.8]","Briancon → Piquemal\n59.4% [53.7 ; 64.5]","Moudenc → Moudenc\n97.6% [96.9 ; 98.1]","Moudenc → NV\n1.2% [0.9 ; 1.7]","Moudenc → Piquemal\n1.2% [0.8 ; 1.7]","NV → Moudenc\n6.9% [5.3 ; 8.6]","NV → NV\n81.0% [79.9 ; 82.0]","NV → Piquemal\n12.1% [10.0 ; 14.0]","Piquemal → Moudenc\n1.3% [0.8 ; 2.2]","Piquemal → NV\n1.6% [1.2 ; 2.3]","Piquemal → Piquemal\n97.1% [96.1 ; 97.8]","RN_Reconquete → Moudenc\n81.2% [74.1 ; 85.7]","RN_Reconquete → NV\n7.9% [5.5 ; 11.6]","RN_Reconquete → Piquemal\n11.0% [7.1 ; 16.7]"]},"nodes":{"name":["Autres (T1)","Briancon (T1)","Moudenc (T1)","NV (T1)","Piquemal (T1)","RN_Reconquete (T1)","Moudenc (T2)","NV (T2)","Piquemal (T2)"],"group":["T1","T1","T1","T1","T1","T1","T2","T2","T2"],"node_tooltip":["Autres (T1)","Briancon (T1)","Moudenc (T1)","NV (T1)","Piquemal (T1)","RN_Reconquete (T1)","Moudenc (T2)","NV (T2)","Piquemal (T2)"]},"options":{"NodeID":"ID","NodeGroup":"group","LinkGroup":"group","colourScale":"d3.scaleOrdinal()\n      .domain([\"T1\",\"T2\",\"Briancon\",\"Moudenc\",\"Piquemal\",\"RN_Reconquete\",\"Autres\",\"NV\"])\n      .range([\"#d9d9d9\",\"#d9d9d9\",\"#59A14F\",\"#F28E2B\",\"#B07AA1\",\"#E15759\",\"#76B7B2\",\"#9C9C9C\"])","fontSize":18,"fontFamily":null,"nodeWidth":36,"nodePadding":30,"units":"","margin":{"top":null,"right":null,"bottom":null,"left":null},"iterations":32,"sinksRight":true}},"evals":[],"jsHooks":{"render":[{"code":"\n  function(el, x) {\n    d3.select(el).selectAll(\".node\")\n      .select(\"title\")\n      .text(function(d) { return d.node_tooltip; });\n\n    d3.select(el).selectAll(\".link\")\n      .select(\"title\")\n      .text(function(d) { return d.link_tooltip; });\n  }\n  ","data":null}]}}</script>
+      </div>
+      <div>
+        <h2>Tableau des reports de voix</h2>
+        <div class="datatables html-widget html-fill-item" id="htmlwidget-d45c62b3e0e99a895414" style="width:100%;height:auto;"></div>
+        <script type="application/json" data-for="htmlwidget-d45c62b3e0e99a895414">{"x":{"filter":"none","vertical":false,"caption":"<caption style=\"caption-side: top; text-align: left; font-weight: bold; font-size: 16px;\">Matrice des reports de voix estimés<\/caption>","data":[["Autres_T1","Briancon_T1","Moudenc_T1","NV_T1","Piquemal_T1","RN_Reconquete_T1"],["34.0% [13.0 ; 62.8]","38.6% [33.4 ; 44.3]","97.6% [96.9 ; 98.1]","6.9% [5.3 ; 8.6]","1.3% [0.8 ; 2.2]","81.2% [74.1 ; 85.7]"],["9.6% [6.3 ; 14.0]","2.0% [1.4 ; 2.8]","1.2% [0.9 ; 1.7]","81.0% [79.9 ; 82.0]","1.6% [1.2 ; 2.3]","7.9% [5.5 ; 11.6]"],["56.4% [25.6 ; 78.6]","59.4% [53.7 ; 64.5]","1.2% [0.8 ; 1.7]","12.1% [10.0 ; 14.0]","97.1% [96.1 ; 97.8]","11.0% [7.1 ; 16.7]"],["100%","100%","100%","100%","100%","100%"]],"container":"<table class=\"stripe hover compact\">\n  <thead>\n    <tr>\n      <th>T1<\/th>\n      <th>Moudenc_T2<\/th>\n      <th>NV_T2<\/th>\n      <th>Piquemal_T2<\/th>\n      <th>Total<\/th>\n    <\/tr>\n  <\/thead>\n<\/table>","options":{"dom":"t","paging":false,"ordering":false,"info":false,"autoWidth":true,"columnDefs":[{"name":"T1","targets":0},{"name":"Moudenc_T2","targets":1},{"name":"NV_T2","targets":2},{"name":"Piquemal_T2","targets":3},{"name":"Total","targets":4}],"order":[],"orderClasses":false}},"evals":[],"jsHooks":[]}</script>
+      </div>
+    </div>
+  </body>
+</html>
 </html>
